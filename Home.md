@@ -54,3 +54,12 @@ Optional<Point> neighbor = algo.getNearestNeighbor(point);          // (3, 3)
 Collection<Point> neighbors = algo.getKNearestNeighbors(point, 3);  // [(3, 3), (1, 2), (5, 7)]
 Collection<Point> neighborhood = algo.getNeighborhood(point, 3.5);  // [(1, 2), (3, 3)]
 ```
+
+# Background
+The current implementation uses [Cover Trees](https://en.wikipedia.org/wiki/Cover_tree), based on the implementation described in [Cover Trees for  Nearest Neighbor](https://dl.acm.org/citation.cfm?id=1143857) (_Beygelzimer et al. in ICML '06_).
+
+A detailed description and benchmark can be found in [Multi-Modal Route Planning in Road and Transit Networks](https://arxiv.org/abs/1809.05481) (_Daniel Tischner '18_).
+
+The following is a benchmark of **Closy version 1.0**. The experiment consists of continuous insertion of nodes, for each of three road networks respectively, and then measuring random nearest neighbor queries, i.e. the execution time of the algorithm. Measurements are done for tree sizes of 1, 10000 and then in steps of 10000. Each measurement is averaged over 1000 queries using randomly selected nodes.
+
+![Close version 1.0 benchmark](https://i.imgur.com/8qWYBG7.png)
