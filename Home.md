@@ -55,6 +55,7 @@ Collection<Point> neighbors = algo.getKNearestNeighbors(point, 3);  // [(3, 3), 
 Collection<Point> neighborhood = algo.getNeighborhood(point, 3.5);  // [(1, 2), (3, 3)]
 ```
 
+***
 # Background
 The current implementation uses [Cover Trees](https://en.wikipedia.org/wiki/Cover_tree), based on the implementation described in [Cover Trees for  Nearest Neighbor](https://dl.acm.org/citation.cfm?id=1143857) (_Beygelzimer et al. in ICML '06_).
 
