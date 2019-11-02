@@ -3,8 +3,8 @@
 
 It is able to compute the nearest neighbor to a given point, as well as retrieving the k-nearest neighbors and also all neighbors within a given range. The corresponding methods are:
 * `Optional<E> getNearestNeighbor(E point)`
-* `Collection<E> getKNearestNeighbors(E point, int k)`
 * `Collection<E> getNeighborhood(E point, double range)`
+* `Collection<E> getKNearestNeighbors(E point, int k)`
 
 # Requirements
 * Requires at least **Java 9**
