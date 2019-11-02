@@ -1,5 +1,5 @@
 # Overview
-**Closy** is a simple library for efficient nearest neighbor computations. It is designed generic and can be used with any class that defines a [metric](https://en.wikipedia.org/wiki/Metric_(mathematics)).
+**Closy** is a simple library for efficient nearest neighbor computations. It is designed generic and can be used with **any class** that defines a [metric](https://en.wikipedia.org/wiki/Metric_(mathematics)).
 
 It is able to compute the nearest neighbor to a given point, as well as retrieving the k-nearest neighbors and also all neighbors within a given range. The corresponding methods are:
 * `Optional<E> getNearestNeighbor(E point)`
@@ -31,7 +31,8 @@ As first step, we need to define a `Metric` that operates on `Point`. We decide 
 class EuclideanDistance implements Metric<Point> {
     @Override
     public double distance(Point a, Point b) {
-        return Math.sqrt(Math.pow(b.getX() - a.getX(), 2) + Math.pow(b.getY() - a.getY(), 2));
+        return Math.sqrt(Math.pow(b.getX() - a.getX(), 2)
+            + Math.pow(b.getY() - a.getY(), 2));
     }
 }
 ```
