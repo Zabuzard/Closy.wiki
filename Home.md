@@ -10,7 +10,7 @@ It is able to compute the nearest neighbor to a given point, as well as retrievi
 * Requires at least **Java 9**
 
 # Getting started
-1. Integrate **Closy** into your project.
+1. Integrate **Closy** into your project. Download the `jar` from the [release section](https://github.com/ZabuzaW/Closy/releases).
 2. Create an implementation of `Metric<E>` for your custom `E` objects
 3. Create an algorithm using `NearestNeighborComputations#of(Metric<E>)`
 4. Add your objects to the algorithm using `NearestNeighborComputation#add(E)`
